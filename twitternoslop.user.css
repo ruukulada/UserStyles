@@ -6,6 +6,11 @@
 @namespace      https://github.com/ruukulada
 ==/UserStyle== */
 @-moz-document domain("x.com") {
+  a[aria-label=Articles],
+  a[aria-label=Calls],
+  a[aria-label=Grok],
+  a[aria-label=Money],
+  a[aria-label="Creator Studio"],
   a[href="/jobs"],
   a[href="/i/grok"],
   a[href="/i/jf/creators/studio"],
@@ -13,10 +18,12 @@
   a[href="/i/premium_sign_up"],
   a[href="/i/spaces/start"],
   a[href="/i/verified-orgs-signup"],
+  a[href="/i/premium-business?referring_page=dash_menu"],
   a[href="https://ads.x.com/?ref=gl-tw-tw-twitter-ads-rweb"],
   a[href$="/communities"],
   a[href$="/lists"],
   button[aria-label^="Subscribe to @"],
+  button[aria-label="Explain this post"],
   button[aria-label="Grok actions"],
   div[aria-label="Timeline: Trending now"] > div > div:nth-child(n+4):nth-child(-n+4),
   div[data-testid=cellInnerDiv]:has(> div > div > div[data-testid=placementTracking]),
