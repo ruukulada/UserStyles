@@ -7,39 +7,29 @@
 ==/UserStyle== */
 @-moz-document domain("x.com") {
   a[aria-label=Articles],
+  a[href="/compose/articles"],
   a[aria-label=Calls],
+  a[href="/i/calls"],
   a[aria-label=Grok],
-  a[aria-label=Money],
-  a[aria-label="Creator Studio"],
-  a[href="/jobs"],
   a[href="/i/grok"],
+  a[aria-label="Creator Studio"],
   a[href="/i/jf/creators/studio"],
-  a[href="/i/monetization"],
+  a[aria-label=Money],
+  a[href="/i/money"],
+  a[aria-label=Premium],
   a[href="/i/premium_sign_up"],
+  a[href^="https://ads.x.com"],
+  a[href^="/i/premium-business"],
   a[href="/i/spaces/start"],
-  a[href="/i/verified-orgs-signup"],
-  a[href="/i/premium-business?referring_page=dash_menu"],
-  a[href="https://ads.x.com/?ref=gl-tw-tw-twitter-ads-rweb"],
   a[href$="/communities"],
   a[href$="/lists"],
-  button[aria-label^="Subscribe to @"],
+  article:has(div[class^="-me-[5px]"] > :nth-child(2)),
   button[aria-label="Explain this post"],
-  button[aria-label="Grok actions"],
-  div[aria-label="Timeline: Trending now"] > div > div:nth-child(n+4):nth-child(-n+4),
-  div[data-testid=cellInnerDiv]:has(> div > div > div[data-testid=placementTracking]),
-  div[data-testid=super-upsell-UpsellButtonRenderProperties],
-  div[data-testid=TopNavBar] + div,
-  div:has(> a[aria-label$="View post analytics"]),
-  div:has(> div > div[data-testid=super-upsell-UpsellCardRenderProperties]),
-  header > div {
+  div[class^="-me-[5px]"],
+  div[class^="-me-0.5"],
+  div:has(> a[aria-label=Grok]),
+  div:has(> button[aria-label="Expand Grok"]),
+  header > div:not(:first-of-type) {
     display: none;
-  }
-  header {
-    z-index: 0 !important;
-    height: 6.929rem !important;
-  }
-  div:has(> button[data-testid=bookmark], > button[data-testid=removeBookmark]) {
-    flex: 1 1 0%;
-    margin-right: 0;
   }
 }
