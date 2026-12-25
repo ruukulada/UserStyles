@@ -23,13 +23,13 @@
   a[href="/i/spaces/start"],
   a[href$="/communities"],
   a[href$="/lists"],
-  li:has(div[class^="-me-[5px]"] > :nth-child(2)),
   button[aria-label="Explain this post"],
   div[class^="-me-[5px]"],
   div[class^="-me-0.5"],
   div:has(> a[aria-label=Grok]),
   div:has(> button[aria-label="Expand Grok"]),
-  header > div:not(:first-of-type) {
+  header > div:not(:first-of-type),
+  li:has(div[class^="-me-[5px]"] > :nth-child(2)) {
     display: none;
   }
 }
