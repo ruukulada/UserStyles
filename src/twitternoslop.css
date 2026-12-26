@@ -4,6 +4,9 @@ a[aria-label=Calls],
 a[href="/i/calls"],
 a[aria-label=Grok],
 a[href="/i/grok"],
+div:has(> a[aria-label=Grok]),
+div:has(> a[href="/i/grok"]),
+div:has(> button[aria-label="Expand Grok"]),
 a[aria-label="Creator Studio"],
 a[href="/i/jf/creators/studio"],
 a[aria-label=Money],
@@ -18,9 +21,27 @@ a[href$="/lists"],
 button[aria-label="Explain this post"],
 div[class^="-me-[5px]"],
 div[class^="-me-0.5"],
-div:has(> a[aria-label=Grok]),
-div:has(> button[aria-label="Expand Grok"]),
 header > div:not(:first-of-type),
 li:has(div[class^="-me-[5px]"] > :nth-child(2)) {
   display: none;
+}
+
+nav[data-bottom-bar] > span[aria-hidden=true] > span {
+  width: 25% !important;
+}
+
+nav[data-bottom-bar]:has(a[href="/home"][aria-current=page]) > span[aria-hidden=true] > span {
+  transform: translateX(0%) !important;
+}
+
+nav[data-bottom-bar]:has(a[href="/explore"][aria-current=page]) > span[aria-hidden=true] > span {
+  transform: translateX(100%) !important;
+}
+
+nav[data-bottom-bar]:has(a[href="/notifications"][aria-current=page]) > span[aria-hidden=true] > span {
+  transform: translateX(200%) !important;
+}
+
+nav[data-bottom-bar]:has(a[href="/i/chat"][aria-current=page]) > span[aria-hidden=true] > span {
+  transform: translateX(300%) !important;
 }
